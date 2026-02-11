@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kopi aku angga</title>
+
+    <!--fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--feather icon-->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!--navbar start-->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">kopi<span> aku angga</span>.</a>
+      <div class="navbar-nav">
+        <a href="#hero">home</a>
+        <a href="#about">tentang saya</a>
+        <a href="#menu">menu</a>
+        <a href="#contact">contact</a>
+      </div>
+      <div class="navbar-extra">
+        <a href="#" id="search"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+    </nav>
+
+    <!--navbar end-->
+
+    <!--hero section-->
+    <section id="hero" class="hero">
+      <main class="content">
+        <div class="hero-text">
+          <h1>Mari Nikmati Secangkir<span> Kopi</span></h1>
+          <p>
+            Kopi adalah sunyi yang bisa diminum. Ia lahir dari biji yang dibakar
+            oleh waktu, mengajarkan bahwa pahit bukan kutukan, melainkan bentuk
+            lain dari kejujuran.
+          </p>
+          <a href="#" class="cta">AYOOO BELI</a>
+        </div>
+      </main>
+    </section>
+    <section id="about" class="about">
+      <h2><span>Tentang </span>Saya</h2>
+      <div class="row">
+        <div class="about-img">
+          <img src="foto/aing.jpeg" alt="tentang saya" />
+        </div>
+        <div class="content">
+          <h3>Tentang saya Dan kopi</h3>
+          <p>
+            Aku adalah kopi yang belajar mengenal sabar, diseduh oleh waktu,
+            digiling oleh pengalaman. Kadang pahitku jujur, kadang manisku
+            datang terlambat, tapi selalu kutinggalkan hangat bagi siapa pun
+            yang berani menegukku perlahan. Seperti kopi di pagi yang sepi, aku
+            tak pernah berisik meminta dipahami. Aku cukup ada untuk menemani,
+            menguatkan, dan diam-diam menjadi rumah bagi lelah yang tak pandai
+            bercerita.
+          </p>
+          <p>
+            Seperti americano aku adalah kopi yang tak pernah takut pada
+            pahitnya sendiri. Ia tahu, rasa tidak selalu diciptakan untuk
+            menyenangkan, tapi untuk jujur. Dalam diamnya, aku seperti cangkir
+            yang mengepul pelan—menyimpan cerita, luka, dan harapan yang tak
+            diumbar, namun selalu terasa bagi mereka yang mau mendekat.
+          </p>
+          <p>
+            di satu sisi aku memang pahit, namun penikmat diriku adalah orang
+            orang yang jujur dengan apa artinya kenikmatan.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section id="menu" class="menu">
+      <h2><span>Menu </span>Kami</h2>
+      <p>diantara pahit dan hanggat, kami meracik rasa yang pulang ke jiwa.</p>
+
+      <div class="row">
+        <div class="menu-card">
+          <img
+            src="foto/americano.jpeg"
+            alt="Americano"
+            class="menu-card-foto"
+          />
+          <h3 class="menu-card-title">- Americano -</h3>
+          <p class="menu-card-price">IDR 5k</p>
+        </div>
+        <div class="menu-card">
+          <img src="foto/late.jpeg" alt="Latte" class="menu-card-foto" />
+          <h3 class="menu-card-title">- Latte -</h3>
+          <p class="menu-card-price">IDR 9k</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2><span>Kontak </span>Kami</h2>
+      <p>Instagram:anggamr_24</p>
+      <div class="row">
+        <form action="simpan.php" method="post">
+          <div class="input-group">
+            <i data-feather="user"></i>
+            <input type="text" name="nama" placeholder="nama" required />
+          </div>
+
+          <div class="input-group">
+            <i data-feather="mail"></i>
+            <input type="email" name="email" placeholder="email" required />
+          </div>
+
+          <div class="input-group">
+            <i data-feather="phone"></i>
+            <input type="text" name="no_hp" placeholder="no hp" required />
+          </div>
+
+          <button type="submit" class="btn">Kirim pesan</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      <div class="socials"></div>
+
+      <div class="links">
+        <a href="#hero">home</a>
+        <a href="#about">tentang kita</a>
+        <a href="#menu">menu</a>
+        <a href="#contact">kontak kita</a>
+      </div>
+
+      <div class="credit">
+        <p>Created by <a href="">Rangga Maulana</a>. | &copy; 2023.</p>
+      </div>
+    </footer>
+
+    <!--feather icon-->
+    <script>
+      feather.replace();
+    </script>
+    <script src="java/script.js"></script>
+  </body>
+</html>
